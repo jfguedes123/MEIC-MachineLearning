@@ -1,0 +1,16 @@
+coachID,tmID,team_name,year,predicted_change,change_probability,actual_change
+meadoma99w,ATL,Atlanta Dream,10,1,0.9606,0.0
+dunnli99wc,IND,Indiana Fever,10,1,0.9497,0.0
+keyst99wc,CHI,Chicago Sky,10,1,0.8652,0.0
+kenlaje99w,WAS,Washington Mystics,10,1,0.7608,1.0
+thompka99w,HOU,Houston Comets,10,1,0.7064,1.0
+rollitr01w,WAS,Washington Mystics,10,0,0.4701,1.0
+gaineco01w,PHO,Phoenix Mercury,10,0,0.4585,0.0
+aglerbr99w,SEA,Seattle Storm,10,0,0.4282,0.0
+zierddo99w,MIN,Minnesota Lynx,10,0,0.3533,1.0
+hugheda99w,SAS,San Antonio Silver Stars,10,0,0.312,0.0
+coylepa99w,NYL,New York Liberty,10,0,0.0993,0.0
+bouceje01w,SAC,Sacramento Monarchs,10,0,0.0488,0.0
+laimbbi01w,DET,Detroit Shock,10,0,0.0248,0.0
+thibami99w,CON,Connecticut Sun,10,0,0.0224,0.0
+coopemi01w,LAS,Los Angeles Sparks,10,0,0.0026,0.0

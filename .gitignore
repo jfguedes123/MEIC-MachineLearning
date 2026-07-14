@@ -1,0 +1,9 @@
+.venv
+personal
+.DS_Store
+activate
+.ipynb_checkpoints
+*/.ipynb_checkpoints/
+ac
+dm
+dm
